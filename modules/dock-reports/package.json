@@ -14,11 +14,11 @@
     "antd": "^5.29.3",
     "dayjs": "^1.11.13",
     "react": "^19.2.8",
-    "react-router-dom": "^7.18.3",
+    "react-router-dom": "^7.18.7",
     "@rbp/module-companies": "*",
     "@rbp/module-products": "*",
     "@rbp/module-fleet": "*",
     "@rbp/module-offers": "*",
-    "@react-pdf/renderer": "^4.9.0"
+    "@react-pdf/renderer": "^4.9.2"
   }
 }
